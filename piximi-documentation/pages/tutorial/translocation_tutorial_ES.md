@@ -44,7 +44,7 @@ Lee los pasos que se indican a continuación y sigue las instrucciones donde se 
 
 - Inicia Piximi en:[https://piximi.app/](https://piximi.app/)
 
-- Carga el proyecto de ejemplo: En la pantalla de inicio, haga clic en `Open Example Project` y selecciona `Translocation Tutorial`. Si ya tienes un proyecto abierto, puedes llegar a la misma lista a través de `Open` > `Project` > `Load Example`. Opcionalmente puedes cambiar el nombre del proyecto en el panel superior izquierdo, como `Ejercicio Piximi`. A medida que se carga el proyecto, se puede ver la progresión en la esquina superior izquierda logotipo <img src="../../img/tutorial_images/Piximi_logo.png" width="80">.
+- Carga el proyecto de ejemplo: En la pantalla de inicio, haga clic en `Open Example Project` y selecciona `Translocation Tutorial`. Si ya tienes un proyecto abierto, puedes llegar a la misma lista a través de `Open` > `Project` > `Load Example`. Opcionalmente puedes cambiar el nombre del proyecto en el panel superior izquierdo, como `Ejercicio Piximi`. A medida que se carga el proyecto, se puede ver la progresión en la esquina inferior derecha.
 
 <img  class="theme-img dark-img content-img" src=../../img/translocation-tutorial/translocation-tutorial-dark-open-example.webp>
 <img  class="theme-img light-img content-img" src=../../img/translocation-tutorial/translocation-tutorial-light-open-example.webp>
@@ -334,7 +334,7 @@ Gráfico de enjambre (_swarm_) de la intensidad total de GFP por categoría.
 
 🔴 PARA HACER
 
-- Haz clic en `Save` en la esquina superior izquierda para guardar todo el proyecto. Verás la animación del logo de Piximi a medida que avanza el guardado <img src="../../img/tutorial_images/Piximi_Progress_logo.png" width="140">.
+- Haz clic en `Save` en la esquina superior izquierda para guardar todo el proyecto. Verás una barra de progreso en la esquina inferior derecha a medida que avanza el proceso de guardado.
 
 ##### 11. **Información adicional**
 
