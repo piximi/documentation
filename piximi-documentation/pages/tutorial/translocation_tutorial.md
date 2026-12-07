@@ -44,7 +44,7 @@ Read through the steps below and follow instructions where stated. Steps where y
 
 - Start Piximi by going to:[https://piximi.app/](https://piximi.app/)
 
-- Load the example project: On the start screen, click `Open Example Project` and select `Translocation Tutorial`. If you already have a project open, you can reach the same list through `Open` > `Project` > `Load Example`. You can optionally change the project name in the top left panel, such as “Piximi Exercise”. As it is loaded, you can see the progression in the top left corner logo <img src="../../img/tutorial_images/Piximi_logo.png" width="80">.
+- Load the example project: On the start screen, click `Open Example Project` and select `Translocation Tutorial`. If you already have a project open, you can reach the same list through `Open` > `Project` > `Load Example`. You can optionally change the project name in the top left panel, such as “Piximi Exercise”. As it is loaded, you can see the progression in the bottom right corner menu.
 
 <img  class="theme-img dark-img content-img" src=../../img/translocation-tutorial/translocation-tutorial-dark-open-example.webp>
 <img  class="theme-img light-img content-img" src=../../img/translocation-tutorial/translocation-tutorial-light-open-example.webp>
@@ -317,7 +317,7 @@ Swarm plot of the total GFP intensity per category.
 
 🔴 TO DO
 
-- Click `Save` in the top left corner to save the entire project. You'll see the Piximi logo animation as the save progresses <img src="../../img/tutorial_images/Piximi_Progress_logo.png" width="140">.
+- Click `Save` in the top left corner to save the entire project. You'll see a menu bar progress in the bottom right as the save progresses.
 
 ##### 11. **Supporting Information**
 
