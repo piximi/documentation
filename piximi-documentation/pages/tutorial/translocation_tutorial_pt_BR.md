@@ -44,7 +44,7 @@ Leia os passos abaixo e siga as instruções onde indicado. Os passos em que voc
 
 - Inicie o Piximi acessando: [https://piximi.app/](https://piximi.app/)
 
-- Carregue o projeto de exemplo: Na tela inicial, clique em “Open Example Project” e selecione “Translocation Tutorial”. Se você já tem um projeto aberto, pode acessar a mesma lista por “Open” > “Project” > “Load Example”. Você também pode alterar o nome do projeto no painel superior esquerdo, como “Exercício Piximi”. Conforme ele é carregado, você pode ver a progressão no logotipo <img src="../../img/tutorial_images/Piximi_logo.png" width="80"> no canto superior esquerdo.
+- Carregue o projeto de exemplo: Na tela inicial, clique em “Open Example Project” e selecione “Translocation Tutorial”. Se você já tem um projeto aberto, pode acessar a mesma lista por “Open” > “Project” > “Load Example”. Você também pode alterar o nome do projeto no painel superior esquerdo, como “Exercício Piximi”. Conforme ele é carregado, você pode ver a progressão no canto inferior direito.
 
 <img  class="theme-img dark-img content-img" src=../../img/translocation-tutorial/translocation-tutorial-dark-open-example.webp>
 <img  class="theme-img light-img content-img" src=../../img/translocation-tutorial/translocation-tutorial-light-open-example.webp>
@@ -335,7 +335,7 @@ Gráfico de enxame (_swarm_) da intensidade total de GFP por categoria.
 
 🔴 PARA FAZER
 
-- Clique em “Save” no canto superior esquerdo para salvar o projeto inteiro. Você verá a animação do logotipo do Piximi conforme o salvamento avança <img src="../../img/tutorial_images/Piximi_Progress_logo.png" width="140">.
+- Clique em “Save” no canto superior esquerdo para salvar o projeto inteiro. Você verá uma barra de progresso no canto inferior direito à medida que o processo de salvamento avança.
 
 ##### 11. **Informações de apoio**
 
